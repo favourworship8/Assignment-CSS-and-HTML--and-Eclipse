@@ -1,0 +1,61 @@
+
+Royal Preparatory School\STW.css{
+header {
+    background-color: blue;
+    color: white;
+    padding: 10px;
+    text-align: left-end;
+    font-family: sans-serif; 
+    flex-wrap: wrap;
+    flex-direction: column;
+}
+
+
+body{
+.header {
+    background-color: blue;
+    color: white;
+    padding: 10px;
+    text-align: left-end;
+    font-family: sans-serif; 
+    flex-wrap: wrap;
+    flex-direction: column;
+}
+
+.about {
+    background-color: black;
+    text-decoration-color: white;
+    padding: 20px;
+    margin: 20px;
+}
+
+.info {
+    background-color: black;
+
+    padding: 20px;
+    margin: 20px;
+}
+
+.feedback {
+    background-color: black;
+    padding: 20px;
+    margin: 20px;
+}
+
+.head{
+  text-transform: capitalize;
+  justify-content: flex-end;
+background-color: black;
+    margin: 20px;
+}
+
+.summary{
+  background-color: black;
+  color: rgb(83, 17, 206);
+  padding: 10px;
+  text-align: center;
+  font-family: sans-serif; 
+  
+}
+}
+}
